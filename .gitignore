@@ -1,0 +1,29 @@
+# CMake ビルド成果物
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+
+# Projucer 生成（使わないが念のため）
+Builds/
+JuceLibraryCode/
+
+# Visual Studio
+*.vcxproj.user
+*.opensdf
+*.sdf
+.vs/
+
+# CLion / JetBrains
+.idea/
+
+# エディタ・OS
+*.suo
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# session ノート（任意）
+worktrees/
